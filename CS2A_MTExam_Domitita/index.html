@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ilocos Sur Tourist Spots and Local Products</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to the Beautiful Province of Ilocos Sur</h1>
+      <nav class="navigation bar">
+        <ul>
+          <a href="index.html">Home</a>
+          <a href="contact.html">Contact Us</a>
+        </ul>
+      </nav>
+    </header>
+    <section class="hero">
+      <img src="assets/ilocosarch.png" alt="Ilocos Sur" />
+      <h2>Discover the Beauty of Ilocos Sur</h2>
+      <p>Tourist Spots and Local Products</p>
+    </section>
+    <section>
+      <h2>Top Tourist Spots</h2>
+      <div class="spots">
+        <div class="card">
+          <img src="assets/pinsalfalls.png" alt="Pinsal Falls" />
+          <h3>Pinsal Falls</h3>
+          <p>
+            It is the largest waterfall in the Ilocos Region, located in Sta.
+            Maria, Ilocos Sur, known for its twin cascades plunging into a
+            serene pool amidst lush greenery and rock formation.
+          </p>
+          <p>#Sta.Maria #Falls #Nature #Adventure #Bonding</p>
+        </div>
+        <div class="card">
+          <img src="assets/baluarte.png" alt="Baluarte Zoo" />
+          <h3>Baluarte Zoo</h3>
+          <p>
+            Experience wildlife and nature with interactive animal shows. The
+            zoo is popular for its resort and zoo complex in Vigan, Ilocos Sur.
+            It is a private state featuring a mini-zoo with exotic animals, a
+            safari gallery, and museum.
+          </p>
+          <p>#Vigan #Zoo #Wildlife #FamilyFun #Animals</p>
+        </div>
+        <div class="card">
+          <img src="assets/amburacaybeach.png" alt="Amburacay Beach" />
+          <h3>Amburacay Beach</h3>
+          <p>
+            A relaxing beach known for its soft, cream-colored or powdery white
+            sand, clear waters, and stunning sunsets.
+          </p>
+          <p>#Beach #Relaxation #Sunset #Nature #FreshAir</p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Local Products</h2>
+      <div class="products">
+        <div class="product">
+          <img src="assets/longganisa.png" alt="Longganisa" />
+          <h3>Vigan Longganisa</h3>
+          <p>
+            A distinct, air-dried Filipino pork sausage from Vigan, Ilocos Sur,
+            known for its salty, tangy, and intensely garlicky flavor profile.
+          </p>
+          <p>₱150 / pack</p>
+          <button onclick="addToCart('Vigan Longganisa')">Add to Cart</button>
+          <button
+            class="remove-btn"
+            onclick="removeFromCart('Vigan Longganisa')"
+          >
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/burnayjar.png" alt="Burnay Jar" />
+          <h3>Burnay Jar</h3>
+          <p>
+            A type of Ilocano stoneware jar made in the Philippines,
+            specifically in Vigan, Ilocos Sur, known for its use in fermentation
+            and storage.
+          </p>
+          <p>₱500 / piece</p>
+          <button onclick="addToCart('Burnay Jar')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Burnay Jar')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/empanada.png" alt="Ilocos Empanada" />
+          <h3>Ilocos Empanada</h3>
+          <p>
+            Crispy fried turnover stuffed with ground meat, vegetables and, egg.
+          </p>
+          <p>₱80 / piece</p>
+          <button onclick="addToCart('Ilocos Empanada')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Empanada')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/bagnet.png" alt="bagnet" />
+          <h3>Bagnet</h3>
+          <p>
+            Deep fried pork belly with a distinctly crispy, crackling skin and
+            tender, flavorful meat inside.
+          </p>
+          <p>₱850 / kilo</p>
+          <button onclick="addToCart('Bagnet')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Bagnet')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/chichacorn.png" alt="Chichacorn" />
+          <h3>Chichacorn</h3>
+          <p>
+            A semi-popped style of cornick that uses glutinous corn, which is
+            treated with lime before frying.
+          </p>
+          <p>₱50 / pack</p>
+          <button onclick="addToCart('Chichacorn')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Chichacorn')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/suka.png" alt="Sukang Iloco" />
+          <h3>Sukang Iloco</h3>
+          <p>
+            A traditional Filipino vinegar from the Ilocos region, made from
+            naturally fermented sugarcane juice that is aged in a clay jars
+            called burnay.
+          </p>
+          <p>₱35 / piece</p>
+          <button onclick="addToCart('Sukang Iloco')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Sukang Iloco')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/kalamay.png" alt="Kalamay" />
+          <h3>Kalamay</h3>
+          <p>
+            A sticky sweet delicacy that is popular in many regions of the
+            Philipines.
+          </p>
+          <p>₱100 / pack</p>
+          <button onclick="addToCart('Kalamay')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Kalamay')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/basi.png" alt="Basi" />
+          <h3>Basi</h3>
+          <p>
+            It is a traditional Filipino fermented alcoholic beverage made from
+            sugarcane juice, popular in the Ilocos region.
+          </p>
+          <p>₱650 / piece</p>
+          <button onclick="addToCart('Basi')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Basi')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/bikobiko.png" alt="Biko-Biko" />
+          <h3>Biko-Biko</h3>
+          <p>
+            Its a sweet rice cake made from coconut milk, brown sugar, and
+            sticky rice. It is usually topped with latik.
+          </p>
+          <p>₱175 / pack</p>
+          <button onclick="addToCart('Biko-Biko')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Biko-Biko')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/balikutsa.png" alt="Balikutsa" />
+          <h3>Balikutsa</h3>
+          <p>
+            It is made from hand-pulled, cooked, and caramelized sugarcane
+            molasees.
+          </p>
+          <p>₱120 / pack</p>
+          <button onclick="addToCart('Balikutsa')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Balikutsa')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/kumpay.png" alt="Kumpay" />
+          <h3>Kumpay</h3>
+          <p>It is a sharp curved-shape metal used for cutting grass.</p>
+          <p>₱35 / pack</p>
+          <button onclick="addToCart('Kumpay')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Kumpay')">
+            Remove from Cart
+          </button>
+        </div>
+        <div class="product">
+          <img src="assets/lechon.png" alt="Lechon" />
+          <h3>Lechon</h3>
+          <p>
+            A whole pig slow-roasted on a spit over charcoal, resulting in
+            incredibly tender, juicy meat and exceptionally crispy, golden-brown
+            skin.
+          </p>
+          <p>₱350 / kilo</p>
+          <button onclick="addToCart('Lechon')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Lechon')">
+            Remove from Cart
+          </button>
+        </div>
+      </div>
+    </section>
+    <footer><p>© RIzalyn Domitita 2025</p></footer>
+  </body>
+</html>
